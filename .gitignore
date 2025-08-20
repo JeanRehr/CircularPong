@@ -1,0 +1,11 @@
+**/.*
+!/.gitignore
+!/.vscode
+
+build/*
+!build/.gitkeep
+
+out/*
+!out/.gitkeep
+
+compile_commands.json
